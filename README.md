@@ -7,7 +7,7 @@ This project is a TypeScript and Advanced JavaScript application that connects t
 2.	Run npm install to install TypeScript and Node type definitions.
 3.	Run npx tsc to compile all TypeScript files from src into JavaScript files inside dist.
 ### How to Run the Application
-1.	Console Mode: Run node dist/index.js in the terminal to fetch five products, test the three percent grocery tax rule on product 16, and verify custom error handling with invalid product 99999.
+1.	Console Mode: Run node dist/main.js in the terminal to fetch five products, test the three percent grocery tax rule on product 16, and verify custom error handling with invalid product 99999.
 2.	Web Interface Mode: Open index.html with Live Server in Visual Studio Code and click Load Products from API to display product cards on screen.
 ## REFLEXIONS
 In this project, I used TypeScript features and Object-Oriented Programming (OOP) principles to keep my code organized, safe, and easy to maintain. First, I created the ProductData interface inside Product.ts to define the exact data types coming from the DummyJSON API, such as numbers for price, discountPercentage, and stock, and strings for title, description, and category. This prevented type mistakes before running the code. Second, I built the Product class with public properties and a constructor to turn raw API data into real product objects. Inside this class, I added methods like getPriceWithDiscount, getFinalPriceWithTax, and displayDetails to keep all product behavior in one place. Finally, I separated the discount and tax math into standalone utility modules, discountCalculator.ts and taxCalculator.ts, so the code follows modular OOP design and can be reused across both the console file index.ts and the browser file ui.ts.
